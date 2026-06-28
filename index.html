@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rebus Brokers - Expert Insurance Solutions</title>
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-primary": "#ffffff",
+                "secondary-container": "#24b2fe",
+                "inverse-on-surface": "#dff4ff",
+                "on-secondary": "#ffffff",
+                "surface-container-high": "#d5ecf8",
+                "on-tertiary-fixed-variant": "#434750",
+                "error": "#ba1a1a",
+                "surface-tint": "#4c56af",
+                "outline-variant": "#c6c5d4",
+                "background": "#f3faff",
+                "secondary-fixed-dim": "#8dcdff",
+                "on-tertiary": "#ffffff",
+                "surface": "#f3faff",
+                "on-primary-fixed": "#000767",
+                "primary-container": "#1a237e",
+                "on-tertiary-fixed": "#181b24",
+                "on-primary-container": "#8690ee",
+                "on-tertiary-container": "#9597a2",
+                "on-error-container": "#93000a",
+                "primary-fixed": "#e0e0ff",
+                "on-background": "#071e27",
+                "primary": "#000666",
+                "error-container": "#ffdad6",
+                "on-surface-variant": "#454652",
+                "inverse-primary": "#bdc2ff",
+                "on-secondary-container": "#004162",
+                "secondary": "#006493",
+                "on-secondary-fixed-variant": "#004b70",
+                "on-secondary-fixed": "#001e30",
+                "on-error": "#ffffff",
+                "tertiary-fixed": "#e0e2ee",
+                "tertiary-fixed-dim": "#c4c6d2",
+                "surface-container-lowest": "#ffffff",
+                "surface-bright": "#f3faff",
+                "surface-container-highest": "#cfe6f2",
+                "tertiary-container": "#2c3039",
+                "surface-variant": "#cfe6f2",
+                "secondary-fixed": "#cae6ff",
+                "surface-container-low": "#e6f6ff",
+                "surface-container": "#dbf1fe",
+                "surface-dim": "#c7dde9",
+                "on-surface": "#071e27",
+                "tertiary": "#181b23",
+                "on-primary-fixed-variant": "#343d96",
+                "primary-fixed-dim": "#bdc2ff",
+                "inverse-surface": "#1e333c",
+                "outline": "#767683"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "stack-lg": "32px",
+                "stack-sm": "8px",
+                "margin-mobile": "20px",
+                "margin-desktop": "64px",
+                "stack-md": "16px",
+                "gutter": "24px",
+                "container-max": "1200px",
+                "section-padding": "80px"
+        },
+        "fontFamily": {
+                "label-md": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-xl-mobile": [
+                        "Hanken Grotesk"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Hanken Grotesk"
+                ],
+                "headline-xl": [
+                        "Hanken Grotesk"
+                ],
+                "headline-sm": [
+                        "Hanken Grotesk"
+                ],
+                "headline-lg": [
+                        "Hanken Grotesk"
+                ],
+                "body-sm": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-xl-mobile": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-xl": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-sm": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style data-purpose="custom-typography">
+    body {
+      font-family: 'Hanken Grotesk', sans-serif;
+      color: #1a237e;
+    }
+    .hero-gradient {
+      background: linear-gradient(rgba(243, 250, 255, 0.8), rgba(243, 250, 255, 0.9)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDfd8x1pkNZPP4pE3KVbJHfvc_DEcgPuI8F6fc4PHkBI8BddDDTuRfoub2FwHlYKQB5-jfbnMF5Yq7mWcZWlYnrx9-2pVCuchYDdXpFLGEJ_KaC5seMD8UT3kXZdLwy3EP_qKiuz8IzcZgPiIZADf6cYnOBh1uDpDgslgaj3SPHL0-vLiN58NoPDmHSb8izUYiCW7rQZAgNeOZfO5aNQDWI9VTfbQTZ0bgJrnli-0g9LvWACOpvP5ChiFjPRBXw2YQPV2kj2yHsBhrb');
+      background-size: cover;
+      background-position: center;
+    }
+    .faq-accordion details[open] summary .expand-icon {
+      transform: rotate(180deg);
+    }
+    .faq-accordion summary::-webkit-details-marker {
+      display: none;
+    }
+    .service-card-details[open] summary .service-expand-icon {
+      transform: rotate(180deg);
+    }
+    .service-card-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    /* Mobile nav */
+    #mobile-menu {
+      display: none;
+    }
+    #mobile-menu.open {
+      display: block;
+    }
+    /* Prevent horizontal overflow */
+    html, body {
+      overflow-x: hidden;
+      width: 100%;
+    }
+    /* Ensure images don't overflow */
+    img { max-width: 100%; height: auto; }
+    /* Fix logo on mobile */
+    @media (max-width: 1023px) {
+      header .h-28 { height: 5rem; }
+    }
+    @media (max-width: 640px) {
+      header .h-28 { height: 4rem; }
+      .text-headline-xl { font-size: 2rem !important; line-height: 2.5rem !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- BEGIN: TopBar -->
+<div class="bg-surface-container-low border-b border-outline-variant py-2 hidden md:block">
+<div class="container mx-auto px-4 flex justify-between items-center text-xs font-medium text-on-surface-variant"><div class="flex items-center space-x-6"><span class="flex items-center"><svg class="w-4 h-4 mr-1 text-secondary" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg> 011 072 5960</span><span class="flex items-center"><svg class="w-4 h-4 mr-1 text-secondary" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg> 34 Warrington Hall, Johannesburg</span></div><div class="flex items-center space-x-4"><a class="bg-primary text-on-primary px-3 py-1 rounded-sm hover:bg-opacity-90 transition-all uppercase font-bold tracking-wider" href="#">START A QUOTE</a></div></div>
+</div>
+<!-- END: TopBar -->
+<!-- BEGIN: MainHeader -->
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+<div class="container mx-auto px-4 flex justify-between items-center py-2">
+<div class="flex items-center">
+<img alt="Rebus Brokers Logo" class="h-28 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwqE-X40MzJUttK-w8_pug1IumskWNqqfjquXAnv7Q51XCHZb1odrcfNRLikuIDozhxiUP3K7QPf4vvfOhogOt_d4aXu1gT4nOJ1_OfL0tHBLEJlK6SuNw6-Y94HDFSCOBiUZV6BwLjpLJaK5iA6IiY1QiYIq8e5uk1idGl-REt7Cz2349IYG9QskJ4b_LKZZde1XP_RP9rZDGa_3YimyB_P3brvnFqHzhjygtprGqS5NIRyHMgH434WO_pcpR2yBZgNrELfeTSGPQ"/>
+</div>
+<nav class="hidden lg:flex space-x-8 items-center text-sm font-bold tracking-wider text-primary">
+<a class="hover:text-secondary border-b-2 border-transparent hover:border-secondary transition-all pb-1 uppercase" href="#">Home</a>
+<a class="hover:text-secondary border-b-2 border-transparent hover:border-secondary transition-all pb-1 uppercase" href="#services">Services</a>
+<a class="hover:text-secondary border-b-2 border-transparent hover:border-secondary transition-all pb-1 uppercase" href="#how-it-works">How it Works</a>
+<a class="hover:text-secondary border-b-2 border-transparent hover:border-secondary transition-all pb-1 uppercase" href="#claims">Claims</a>
+<a class="hover:text-secondary border-b-2 border-transparent hover:border-secondary transition-all pb-1 uppercase" href="#contact">Contact</a>
+</nav>
+<button id="menu-btn" class="lg:hidden text-primary p-2" aria-label="Open menu" aria-expanded="false">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+</header>
+<!-- Mobile Nav Drawer -->
+<div id="mobile-menu" class="lg:hidden bg-white border-b border-outline-variant shadow-lg z-40 relative">
+  <nav class="container mx-auto px-4 py-4 flex flex-col space-y-4 text-sm font-bold tracking-wider text-primary">
+    <a class="hover:text-secondary uppercase py-2 border-b border-outline-variant" href="#" onclick="closeMobileMenu()">Home</a>
+    <a class="hover:text-secondary uppercase py-2 border-b border-outline-variant" href="#services" onclick="closeMobileMenu()">Services</a>
+    <a class="hover:text-secondary uppercase py-2 border-b border-outline-variant" href="#how-it-works" onclick="closeMobileMenu()">How it Works</a>
+    <a class="hover:text-secondary uppercase py-2 border-b border-outline-variant" href="#about" onclick="closeMobileMenu()">About Us</a>
+    <a class="hover:text-secondary uppercase py-2 border-b border-outline-variant" href="#claims" onclick="closeMobileMenu()">Claims</a>
+    <a class="hover:text-secondary uppercase py-2 border-b border-outline-variant" href="#contact" onclick="closeMobileMenu()">Contact</a>
+    <a class="bg-primary text-on-primary px-4 py-3 rounded-sm font-bold text-center uppercase tracking-wide mt-2" href="#contact" onclick="closeMobileMenu()">START A QUOTE</a>
+    <div class="flex items-center gap-2 text-xs text-on-surface-variant pt-2">
+      <svg class="w-4 h-4 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+      <a href="tel:0110725960" class="font-semibold">011 072 5960</a>
+    </div>
+  </nav>
+</div>
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', isOpen);
+    menuBtn.innerHTML = isOpen
+      ? `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>`
+      : `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>`;
+  });
+  function closeMobileMenu() {
+    mobileMenu.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', false);
+    menuBtn.innerHTML = `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>`;
+  }
+</script>
+<!-- END: MainHeader -->
+<!-- BEGIN: HeroSection -->
+<section class="hero-gradient py-20 lg:py-32">
+<div class="container mx-auto px-4">
+<div class="max-w-3xl">
+<h1 class="text-headline-xl-mobile md:text-headline-xl font-headline-xl text-primary mb-6">
+          Pay up to <span class="text-secondary">40% less</span> on your insurance - with a broker who actually knows you.
+        </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-10 max-w-2xl">
+          We compare quotes from over 20 leading South African insurers and build a policy that fits your life, not a template. Personal service, not a call centre.
+        </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-sm font-bold text-center hover:bg-opacity-90 transition-all shadow-lg uppercase tracking-wide" href="#contact">
+            Start My Comparison →
+          </a>
+<a class="bg-white border-2 border-primary text-primary px-8 py-4 rounded-sm font-bold text-center hover:bg-primary hover:text-white transition-all uppercase tracking-wide" href="#services">
+            View Our Services
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: PillarCards -->
+<section class="relative -mt-16 z-10">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0 shadow-2xl">
+<!-- Card 1: Independence -->
+<div class="bg-primary text-on-primary p-8 md:p-12 text-center flex flex-col items-center">
+<div class="mb-6 p-4 bg-white/10 rounded-full">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-4 uppercase tracking-widest">Independence</h3>
+<p class="text-on-primary/80 text-sm leading-relaxed">
+            We work for you, not the insurance companies. We query 20+ insurers to find you the absolute best rates.
+          </p>
+</div>
+<!-- Card 2: Savings -->
+<div class="bg-[#151c63] text-on-primary p-8 md:p-12 text-center flex flex-col items-center">
+<div class="mb-6 p-4 bg-white/10 rounded-full">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-4 uppercase tracking-widest">Real Savings</h3>
+<p class="text-on-primary/80 text-sm leading-relaxed">
+            Our clients save an average of 40% on their premiums while maintaining or improving their coverage levels.
+          </p>
+</div>
+<!-- Card 3: Support -->
+<div class="bg-secondary text-on-secondary p-8 md:p-12 text-center flex flex-col items-center">
+<div class="mb-6 p-4 bg-white/10 rounded-full">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-4 uppercase tracking-widest">24/7 Support</h3>
+<p class="text-on-secondary/80 text-sm leading-relaxed">
+            Emergency claims support when you need it most. No call centers, just direct lines to experts who care.
+          </p>
+</div>
+</div>
+</div>
+</section><!-- BEGIN: AboutSection -->
+<section class="py-20 bg-white" id="about">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-6">
+<div class="inline-block px-3 py-1 bg-surface-container-low text-secondary text-label-md rounded-sm uppercase tracking-widest mb-2">Our Story</div>
+<h2 class="text-headline-lg font-headline-lg text-primary uppercase tracking-tight">About Rebus Brokers</h2>
+<div class="w-20 h-1 bg-secondary mb-8"></div>
+<div class="space-y-4 text-body-md text-on-surface-variant leading-relaxed">
+<p class="">
+            Mr. Tshehlakgolo T Thobejane is the founder and CEO of Rebus Brokers, is a Graduate with a National Diploma in Marketing from Tshwane University of Technology.
+          </p>
+<p class="">
+            Having spent several years at Discovery as an Independent Contractor, he has gained a vast knowledge of the industry and the specific needs of his clientele, with Rebus Brokers he is now able to service his client’s needs with an integrity that provides customer security and satisfaction to protect and deliver quality product with uncompromising service.
+          </p>
+<p class="">
+            Rebus Brokers is an independent, short-term insurance and long-term insurance offering our clients a variety of tailor made insurance products and services.
+          </p>
+</div>
+</div>
+<div class="relative">
+<div class="bg-surface-container p-12 rounded-xl border border-outline-variant relative z-10">
+<p class="text-headline-sm font-headline-sm text-primary italic mb-6">
+            Rebus Brokers is highly focused on client’s needs and will provide their services in a competent, integrity and honest manner.
+          </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-1 bg-primary"></div>
+<p class="text-label-md font-bold text-primary uppercase tracking-widest">T.T. Thobejane, Founder</p>
+</div>
+</div>
+<div class="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 w-full h-full border-2 border-secondary/20 rounded-xl -z-0"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: AboutSection -->
+<!-- END: PillarCards -->
+<!-- BEGIN: StatsSection -->
+<section class="py-16 bg-white">
+<div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+<div class="text-center">
+<div class="text-4xl sm:text-headline-xl font-headline-xl text-primary mb-2">20+</div>
+<p class="text-on-surface-variant uppercase text-xs font-bold tracking-widest">Insurers Compared</p>
+</div>
+<div class="text-center">
+<div class="text-4xl sm:text-headline-xl font-headline-xl text-primary mb-2">40%</div>
+<p class="text-on-surface-variant uppercase text-xs font-bold tracking-widest">Max Savings</p>
+</div>
+<div class="text-center">
+<div class="text-4xl sm:text-headline-xl font-headline-xl text-primary mb-2">15 min</div>
+<p class="text-on-surface-variant uppercase text-xs font-bold tracking-widest">To Get Quotes</p>
+</div>
+<div class="text-center">
+<div class="text-4xl sm:text-headline-xl font-headline-xl text-primary mb-2">24/7</div>
+<p class="text-on-surface-variant uppercase text-xs font-bold tracking-widest">Claims Support</p>
+</div>
+</div>
+</section>
+<!-- END: StatsSection -->
+<!-- BEGIN: ServicesSection -->
+<section class="py-20 bg-surface" id="services">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="text-headline-lg font-headline-lg text-primary mb-4 uppercase tracking-tight">Services</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Expert solutions for every part of your life</p>
+<div class="w-20 h-1 bg-secondary mx-auto mt-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+<!-- Service 1: Motor -->
+<div class="flex flex-col bg-white p-8 rounded-lg shadow-sm border border-outline-variant hover:border-secondary transition-all duration-300">
+<div class="flex items-start mb-4">
+<div class="mr-6 bg-surface p-3 rounded-sm">
+<span class="material-symbols-outlined text-primary text-3xl">directions_car</span>
+</div>
+<h4 class="text-headline-sm font-headline-sm text-primary">Motor Insurance</h4>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-6">Expert car insurance with competitive comparisons and dedicated roadside support.</p>
+<details class="service-card-details group">
+<summary class="flex items-center text-xs font-bold text-secondary cursor-pointer hover:underline uppercase tracking-wider list-none">
+<span>Learn More</span>
+<span class="material-symbols-outlined ml-1 text-sm transition-transform service-expand-icon">expand_more</span>
+</summary>
+<div class="mt-4 pt-4 border-t border-outline-variant text-body-sm text-on-surface-variant leading-relaxed space-y-2">
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Multiple competitive quotes within 15 mins</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Up to 40% discount on premiums</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Tailor-made policies and personalised service</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> 24h Emergency, Roadside and Towing assistance</p>
+</div>
+</details>
+</div>
+<!-- Service 2: Home -->
+<div class="flex flex-col bg-white p-8 rounded-lg shadow-sm border border-outline-variant hover:border-secondary transition-all duration-300">
+<div class="flex items-start mb-4">
+<div class="mr-6 bg-surface p-3 rounded-sm">
+<span class="material-symbols-outlined text-primary text-3xl">home</span>
+</div>
+<h4 class="text-headline-sm font-headline-sm text-primary">Home Insurance</h4>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-6">Protect your home and contents with guaranteed premiums and 24/7 assistance.</p>
+<details class="service-card-details group">
+<summary class="flex items-center text-xs font-bold text-secondary cursor-pointer hover:underline uppercase tracking-wider list-none">
+<span>Learn More</span>
+<span class="material-symbols-outlined ml-1 text-sm transition-transform service-expand-icon">expand_more</span>
+</summary>
+<div class="mt-4 pt-4 border-t border-outline-variant text-body-sm text-on-surface-variant leading-relaxed space-y-2">
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Premium guaranteed for 12 months</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> 24h free emergency home assistance</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Referral service for vetted plumbers/electricians</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Fixed excess options and portable possessions cover</p>
+</div>
+</details>
+</div>
+<!-- Service 3: Commercial -->
+<div class="flex flex-col bg-white p-8 rounded-lg shadow-sm border border-outline-variant hover:border-secondary transition-all duration-300">
+<div class="flex items-start mb-4">
+<div class="mr-6 bg-surface p-3 rounded-sm">
+<span class="material-symbols-outlined text-primary text-3xl">business_center</span>
+</div>
+<h4 class="text-headline-sm font-headline-sm text-primary">Commercial</h4>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-6">Comprehensive business risk cover with efficient, professional claim management.</p>
+<details class="service-card-details group">
+<summary class="flex items-center text-xs font-bold text-secondary cursor-pointer hover:underline uppercase tracking-wider list-none">
+<span>Learn More</span>
+<span class="material-symbols-outlined ml-1 text-sm transition-transform service-expand-icon">expand_more</span>
+</summary>
+<div class="mt-4 pt-4 border-t border-outline-variant text-body-sm text-on-surface-variant leading-relaxed space-y-2">
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Multiple full quotations with one call</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Best value for money tailor-made products</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Individual risk assessment for your business</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Fast and efficient claims processing</p>
+</div>
+</details>
+</div>
+<!-- Service 4: Financial Planning -->
+<div class="flex flex-col bg-white p-8 rounded-lg shadow-sm border border-outline-variant hover:border-secondary transition-all duration-300">
+<div class="flex items-start mb-4">
+<div class="mr-6 bg-surface p-3 rounded-sm">
+<span class="material-symbols-outlined text-primary text-3xl">query_stats</span>
+</div>
+<h4 class="text-headline-sm font-headline-sm text-primary">Financial Planning</h4>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-6">Strategic planning for Life and Medical needs to secure your family's future.</p>
+<details class="service-card-details group">
+<summary class="flex items-center text-xs font-bold text-secondary cursor-pointer hover:underline uppercase tracking-wider list-none">
+<span>Learn More</span>
+<span class="material-symbols-outlined ml-1 text-sm transition-transform service-expand-icon">expand_more</span>
+</summary>
+<div class="mt-4 pt-4 border-t border-outline-variant text-body-sm text-on-surface-variant leading-relaxed space-y-2">
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Planning for financial goals and family protection</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Life, Disablement, and Severe illness cover</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Income protection strategies</p>
+<p class="italic mt-2 text-primary">"In case of unforeseen event Rebus will insure that your loved ones are covered"</p>
+</div>
+</details>
+</div>
+<!-- Service 5: Investments -->
+<div class="flex flex-col bg-white p-8 rounded-lg shadow-sm border border-outline-variant hover:border-secondary transition-all duration-300">
+<div class="flex items-start mb-4">
+<div class="mr-6 bg-surface p-3 rounded-sm">
+<span class="material-symbols-outlined text-primary text-3xl">trending_up</span>
+</div>
+<h4 class="text-headline-sm font-headline-sm text-primary">Investments</h4>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-6">Expert investment advice focused on your appetite for risk and long-term goals.</p>
+<details class="service-card-details group">
+<summary class="flex items-center text-xs font-bold text-secondary cursor-pointer hover:underline uppercase tracking-wider list-none">
+<span>Learn More</span>
+<span class="material-symbols-outlined ml-1 text-sm transition-transform service-expand-icon">expand_more</span>
+</summary>
+<div class="mt-4 pt-4 border-t border-outline-variant text-body-sm text-on-surface-variant leading-relaxed space-y-2">
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Tailored advice for your financial journey</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Risk-appetite focused portfolios</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Industry-leading financial partnerships</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Taking control of your long-term financial well-being</p>
+</div>
+</details>
+</div>
+<!-- Service 6: Claims Support -->
+<div class="flex flex-col bg-white p-8 rounded-lg shadow-sm border border-outline-variant hover:border-secondary transition-all duration-300">
+<div class="flex items-start mb-4">
+<div class="mr-6 bg-surface p-3 rounded-sm">
+<span class="material-symbols-outlined text-primary text-3xl">headset_mic</span>
+</div>
+<h4 class="text-headline-sm font-headline-sm text-primary">Claims Support</h4>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-6">Dedicated assistance when it matters most, managing the entire process for you.</p>
+<details class="service-card-details group">
+<summary class="flex items-center text-xs font-bold text-secondary cursor-pointer hover:underline uppercase tracking-wider list-none">
+<span>Learn More</span>
+<span class="material-symbols-outlined ml-1 text-sm transition-transform service-expand-icon">expand_more</span>
+</summary>
+<div class="mt-4 pt-4 border-t border-outline-variant text-body-sm text-on-surface-variant leading-relaxed space-y-2">
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Dedicated claim contact person</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Fast processing through direct insurer channels</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Active management from submission to payout</p>
+<p class="flex items-start gap-2"><span class="text-secondary font-bold">•</span> Independent advice during the claims process</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+</section>
+<!-- END: ServicesSection -->
+<!-- BEGIN: Side-by-Side Value Proposition -->
+<section class="py-20 bg-surface-container-low">
+<div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-white p-12 rounded-xl border border-outline-variant shadow-sm flex flex-col justify-center">
+<h3 class="text-headline-lg font-headline-lg text-primary mb-6">Expert Advice, Not Sales Tactics</h3>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">Our brokers are qualified financial professionals with decades of combined experience. We don't push specific products - we find the solutions that offer the best risk-to-reward ratio for your specific assets.</p>
+</div>
+<div class="h-80 md:h-auto rounded-xl overflow-hidden shadow-lg border border-white">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA4G4ZpConP1RAvruSdf9U5uOK1hlev21fiykwqku7Ys_UoWtEkq-wf6Oj-fIHOFqcaSecGRvjvg9LcxE8p59zos-YaV06YOQKTQkFJTO2_EWx6finBulqayCDir490IpDw0YoifdpsF87Yrz3uHsvuL6AG25reHrTGVl85m7RUTnlLz6NNEvv0te4mgRCXpPr7WcLVcl0KF085gv1uZ5uJphfBREmHE6jJgsI9QQXkkDfUjZqd1holITmFY7jc-7bQdTMowgyOu6YK')"></div>
+</div>
+<div class="h-80 md:h-auto rounded-xl overflow-hidden shadow-lg order-4 md:order-3 border border-white">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDjrmwJvPzdIMqCp2wf-3vhg4pJE3-AHwCP32TQTe-6PgLjtVvP3rQ2P2Rr65C_aN1sbculblx46l_2Lu_SW87D-bigHja2CqkynUJMkGdNPzzkUjXA-jWVkWIuWH7jpE1OhUa8XvvXGyn3GjwCfHM2MT5bFn41DZX2tldJuNdWNSF4ztOIozpfWijDdO8-yypBORunWDtkMfFpNP1v7kQR3VE3_XdbFCSECqmKN3dt1Lh_3_p9mKJh_Odte7G3FnjrLdTwHupKvMj-')"></div>
+</div>
+<div class="bg-primary p-12 rounded-xl shadow-sm flex flex-col justify-center order-3 md:order-4">
+<h3 class="text-headline-lg font-headline-lg text-on-primary mb-6">Institutional Strength, Boutique Service</h3>
+<p class="text-on-primary/80 text-body-lg leading-relaxed">As an FSP-registered brokerage, we command the same respect from insurers as the largest national firms, yet we maintain a boutique service level where every client is known by name, not by a policy number.</p>
+</div>
+</div>
+</section>
+<!-- END: Side-by-Side Value Proposition -->
+<!-- BEGIN: HowItWorks -->
+<section class="py-24 bg-white" id="how-it-works">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="text-headline-lg font-headline-lg text-primary mb-4 uppercase tracking-tight">How We Work For You</h2>
+<div class="w-20 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+<div class="relative pt-10">
+<span class="text-7xl sm:text-8xl font-black text-surface-container-low absolute top-0 left-0 z-0 leading-none">01</span>
+<div class="relative z-10">
+<h4 class="text-headline-sm font-headline-sm text-primary mb-4">Tell Us Your Needs</h4>
+<p class="text-body-sm text-on-surface-variant leading-relaxed">Answer a few questions about your assets, lifestyle, or business so we can build your profile.</p>
+</div>
+</div>
+<div class="relative pt-10">
+<span class="text-7xl sm:text-8xl font-black text-surface-container-low absolute top-0 left-0 z-0 leading-none">02</span>
+<div class="relative z-10">
+<h4 class="text-headline-sm font-headline-sm text-primary mb-4">Market Search</h4>
+<p class="text-body-sm text-on-surface-variant leading-relaxed">We query our network of 20+ insurers to find the best rates and, more importantly, the best coverage.</p>
+</div>
+</div>
+<div class="relative pt-10">
+<span class="text-7xl sm:text-8xl font-black text-surface-container-low absolute top-0 left-0 z-0 leading-none">03</span>
+<div class="relative z-10">
+<h4 class="text-headline-sm font-headline-sm text-primary mb-4">Explain Options</h4>
+<p class="text-body-sm text-on-surface-variant leading-relaxed">We present you with a shortlist and explain the fine print in plain language so you can choose with confidence.</p>
+</div>
+</div>
+<div class="relative pt-10">
+<span class="text-7xl sm:text-8xl font-black text-surface-container-low absolute top-0 left-0 z-0 leading-none">04</span>
+<div class="relative z-10">
+<h4 class="text-headline-sm font-headline-sm text-primary mb-4">Fully Covered</h4>
+<p class="text-body-sm text-on-surface-variant leading-relaxed">We handle all the paperwork. You walk away with better cover, lower premiums, and a broker who has your back.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: HowItWorks -->
+<!-- BEGIN: Testimonials -->
+<section class="py-20 bg-surface-container-low" id="testimonials">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="text-headline-lg font-headline-lg text-primary">Trusted by Families &amp; Businesses</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white p-8 rounded-xl shadow-sm border border-outline-variant flex flex-col h-full">
+<div class="flex gap-1 text-secondary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface-variant italic flex-grow mb-8">"Rebus Brokers saved me R850 every month on my car insurance alone. But more importantly, when I had a bumper bashing, they handled everything. I didn't have to wait on hold once."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAN-Mk70KB1B0IKY2xj6mDOyDWQHnkdHxivTCooJR0pnizEmo_tTc6ihamb9AY2e6J54k8sl0lG-xusGEbY2TMKrP7FtvauJfqKU_l7MQqrKTruwoki1PvpstMpekndMSKgL0WlXh5RZYS_miSo2kUB8LrrS4OdqKAMxx5xFHkyjFWc75Nt1bZ3WS7h9EY2Y6Wug1ScEvr64V8KZ3JF_XP1M9G-vXSmFLh9OKQkHaKBbe1paccnKnOKkt7NjaC6AZ2cozEZDU3eGFfi')"></div>
+</div>
+<div>
+<h5 class="text-headline-sm font-headline-sm text-primary" style="font-size: 16px;">Thabo M.</h5>
+<p class="text-label-md font-label-md text-on-surface-variant">Sandton, Johannesburg</p>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-8 rounded-xl shadow-sm border border-outline-variant flex flex-col h-full">
+<div class="flex gap-1 text-secondary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface-variant italic flex-grow mb-8">"Professional, efficient, and actually human. They found cover for my home studio that other insurers wouldn't touch. Truly tailored service that I trust implicitly."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDjfeuooO-buBnmcEkxaldhXMHqUV71CZt2pcTdn2VLnEIztJaWihFIxWg68riezS6AZFv10Z-kpf4EGODbREGRCjkCt_DYw7pELFhcQXy5Hd6jt924iJOrh-yW1siRn-QUY4FizPgzKG-oLpcnvywIQ6i1zf5wf7hPMcRc-SsxvQNSqrtgc-HUszt_BQLk99VTUf500GVikvoBLkyn6_nY30WAaIs2nsapDQclyF1tlXY2xBeLVCtRiHvRmi4sJ8t7d9QEGgxo4EXe')"></div>
+</div>
+<div>
+<h5 class="text-headline-sm font-headline-sm text-primary" style="font-size: 16px;">Sibongile N.</h5>
+<p class="text-label-md font-label-md text-on-surface-variant">Umhlanga, Durban</p>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-8 rounded-xl shadow-sm border border-outline-variant flex flex-col h-full">
+<div class="flex gap-1 text-secondary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface-variant italic flex-grow mb-8">"I've been with Rebus for 5 years. They review my policy every year without me asking, ensuring I'm always on the best rate. You don't find that kind of proactive care elsewhere."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJCvRg_FK1nFGjO_CLz7jXoByZolmYaC0IiZgPpBr_8ozyiYv0VjTM6VLiHMRibInE-x2ZOFl-npuHFYm6RyZXGYDceF1A8SUcGdGy31oFqatA70H4I6kfnes0EUzHiysLXv0gSbXcwq1eb5Lr7Ktr8OPEI_-MuK8n2yUNBZYEvk8W1dHo7iezEVITZIdD_HPNdKHe3s7VzzYtFRMtK1GMte35TXW0jLY1SwErw_Le-gBJqP91vTbVdmN1H2_uyneI7v8iDfL07nQj')"></div>
+</div>
+<div>
+<h5 class="text-headline-sm font-headline-sm text-primary" style="font-size: 16px;">Linda V.</h5>
+<p class="text-label-md font-label-md text-on-surface-variant">Stellenbosch, WC</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Testimonials -->
+<!-- BEGIN: ContactAndClaims -->
+<section class="py-24 bg-surface-container-low" id="emergency-assistance"><div class="container mx-auto px-4 max-w-4xl"><div class="text-center mb-16"><h2 class="text-headline-lg font-headline-lg text-primary mb-4 uppercase tracking-tight">Emergency Claims &amp; Assistance</h2><p class="text-body-md font-body-md text-on-surface-variant">In the event of an emergency, please find the direct contact details for our partner insurers below.</p><div class="w-20 h-1 bg-secondary mx-auto mt-6"></div></div><div class="space-y-4"><details class="group bg-white rounded-lg border border-outline-variant overflow-hidden transition-all duration-300"><summary class="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none"><h4 class="text-headline-sm font-headline-sm text-primary pr-8 leading-tight">Partner Insurer Contacts</h4><span class="material-symbols-outlined text-secondary transition-transform duration-300 expand-icon">expand_more</span></summary><div class="p-6 pt-0 text-body-sm text-on-surface-variant leading-relaxed"><div class="grid grid-cols-1 md:grid-cols-2 gap-6"><div class="space-y-1"><p class="font-bold text-primary">Absa Insurance</p><p>Roadside: 080 011 1777</p><p>Lodge Claim: 086 077 3773</p></div><div class="space-y-1"><p class="font-bold text-primary">Affinity</p><p>Roadside: 086 144 6320</p><p>Lodge Claim: 010 900 4800</p></div><div class="space-y-1"><p class="font-bold text-primary">Auto &amp; General</p><p>Roadside: 086 010 5167</p><p>Lodge Claim: 086 010 5167</p></div><div class="space-y-1"><p class="font-bold text-primary">First For Women</p><p>Roadside: 086 010 4212</p><p>Lodge Claim: 086 010 5167</p></div><div class="space-y-1"><p class="font-bold text-primary">King Price</p><p>Roadside: 086 050 5050 (option 4)</p><p>Lodge Claim: 086 050 5050</p></div><div class="space-y-1"><p class="font-bold text-primary">Miway</p><p>Roadside: 086 007 6764</p><p>Lodge Claim: 086 064 6464</p></div><div class="space-y-1"><p class="font-bold text-primary">Momentum</p><p>Roadside: 086 078 4767</p><p>Lodge Claim: 086 000 6784</p></div><div class="space-y-1"><p class="font-bold text-primary">New National (Albatross)</p><p>Roadside: 086 162 8328</p><p>Lodge Claim: 086 162 0000</p></div><div class="space-y-1"><p class="font-bold text-primary">Oakhurst</p><p>Roadside: 086 100 1041</p><p>Lodge Claim: 044 805 3550</p></div><div class="space-y-1"><p class="font-bold text-primary">Quicksure</p><p>Roadside: 086 177 7708</p><p>Lodge Claim: 011 748 4815</p></div><div class="space-y-1"><p class="font-bold text-primary">Santam</p><p>Roadside: 086 050 5911</p><p>Lodge Claim: 086 050 5911</p></div><div class="space-y-1"><p class="font-bold text-primary">SAU</p><p>Roadside: 080 000 2883</p><p>Lodge Claim: 011 777 7216 / 8</p></div><div class="space-y-1"><p class="font-bold text-primary">VUM</p><p>Roadside: 011 991 8726</p><p>Lodge Claim: 086 162 0000</p></div></div></div></details><details class="group bg-white rounded-lg border border-outline-variant overflow-hidden transition-all duration-300"><summary class="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none"><h4 class="text-headline-sm font-headline-sm text-primary pr-8 leading-tight">Important Claims Information &amp; Procedures</h4><span class="material-symbols-outlined text-secondary transition-transform duration-300 expand-icon">expand_more</span></summary><div class="p-6 pt-0 text-body-md text-on-surface-variant leading-relaxed"><ul class="space-y-3 list-disc pl-5"><li class="">Use the roadside assistance numbers provided for towing; using others may result in personal costs.</li><li class="">Report incidents to police within 24 hours (prevents hit-and-run claims).</li><li class="">Get a copy of the police report.</li><li class="">Lodge claims within 30 days. Mention injuries to avoid major financial claims.</li><li class="">Prepare for excess payments as per policy.</li><li class="">Car hire is typically available only once vehicle repairs begin.</li></ul></div></details></div></div></section><section class="bg-primary text-on-primary py-20" id="contact">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<!-- Left: Form -->
+<div class="bg-white p-6 sm:p-8 md:p-12 shadow-2xl rounded-xl">
+<h2 class="text-headline-md font-headline-md text-primary mb-8 uppercase tracking-wide">Request a Comparison</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-xs font-bold text-on-surface-variant uppercase mb-2">Your Name*</label>
+<input class="w-full border-b border-outline-variant focus:border-secondary transition-colors py-2 px-0 text-on-surface focus:ring-0" required="" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-on-surface-variant uppercase mb-2">Your Email*</label>
+<input class="w-full border-b border-outline-variant focus:border-secondary transition-colors py-2 px-0 text-on-surface focus:ring-0" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-xs font-bold text-on-surface-variant uppercase mb-2">Your Phone*</label>
+<input class="w-full border-b border-outline-variant focus:border-secondary transition-colors py-2 px-0 text-on-surface focus:ring-0" required="" type="tel"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-on-surface-variant uppercase mb-2">Type of Insurance</label>
+<select class="w-full border-b border-outline-variant focus:border-secondary transition-colors py-2 px-0 text-on-surface focus:ring-0">
+<option>Motor Insurance</option>
+<option>Home Insurance</option>
+<option>Commercial Insurance</option>
+<option>Financial Planning</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-xs font-bold text-on-surface-variant uppercase mb-2">Message</label>
+<textarea class="w-full border-b border-outline-variant focus:border-secondary transition-colors py-2 px-0 text-on-surface focus:ring-0" rows="3"></textarea>
+</div>
+<button class="bg-primary text-on-primary font-bold py-4 px-12 rounded-sm hover:bg-opacity-90 transition-all uppercase tracking-widest w-full md:w-auto shadow-md" type="submit">
+              Send Request
+            </button>
+</form>
+</div>
+<!-- Right: Contact Info -->
+<div class="lg:pt-10">
+<h2 class="text-headline-xl font-headline-xl text-on-primary mb-6">Compare &amp; Save Today</h2>
+<p class="text-body-lg text-on-primary/80 mb-10 leading-relaxed">
+            Fill out this form and one of our expert brokers will reach out with a comprehensive comparison within 24 hours. No call centres, no automated scripts - just real experts finding you real savings.
+          </p>
+<div class="space-y-8 mb-12">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-2xl">verified</span>
+<div>
+<p class="text-headline-sm font-headline-sm text-on-primary" style="font-size: 18px;">Independent Advice</p>
+<p class="text-body-sm text-on-primary/70">We work for you, not the insurance companies.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-2xl">security</span>
+<div>
+<p class="text-headline-sm font-headline-sm text-on-primary" style="font-size: 18px;">Data Privacy</p>
+<p class="text-body-sm text-on-primary/70">Your information is handled with POPIA-compliant security.</p>
+</div>
+</div>
+<div class="flex items-start gap-4"><span class="material-symbols-outlined text-secondary text-2xl">location_on</span><div><p class="text-headline-sm font-headline-sm text-on-primary" style="font-size: 18px;">Physical Address</p><p class="text-body-sm text-on-primary/70">34 Warrington Hall, Nugget &amp; Cnr, Pietersen St, Johannesburg, 2001</p></div></div></div>
+<div class="space-y-6 pt-6 border-t border-on-primary/10" id="claims">
+<div class="flex items-center">
+<div class="bg-white/10 p-4 rounded-full mr-6">
+<span class="material-symbols-outlined text-secondary">call</span>
+</div>
+<div>
+<p class="text-xs uppercase font-bold text-secondary-container tracking-widest">24/7 Hotline</p>
+<p class="text-headline-md font-headline-md">011 072 5960</p>
+</div>
+</div>
+<div class="flex items-center">
+<div class="bg-white/10 p-4 rounded-full mr-6">
+<span class="material-symbols-outlined text-secondary">mail</span>
+</div>
+<div>
+<p class="text-xs uppercase font-bold text-secondary-container tracking-widest">Direct Claims</p>
+<p class="text-xl font-bold">claims@rebus.co.za</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: ContactAndClaims -->
+<!-- BEGIN: FAQSection -->
+<section class="py-24 bg-white faq-accordion">
+<div class="container mx-auto px-4 max-w-4xl">
+<div class="text-center mb-16">
+<h2 class="text-headline-lg font-headline-lg text-primary mb-4 uppercase tracking-tight">Frequently Asked Questions</h2>
+<div class="w-20 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="space-y-4">
+<!-- Question 1 -->
+<details class="group bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden transition-all duration-300" open="">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
+<h4 class="text-headline-sm font-headline-sm text-primary pr-8 leading-tight">Can age have an impact on the amount payable on my premiums?</h4>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 expand-icon">expand_more</span>
+</summary>
+<div class="p-6 pt-0 text-body-md text-on-surface-variant leading-relaxed">
+            Age does influence the premium payable as older drivers may have fewer accidents than younger ones and therefore a lower premium is charged for the more experienced drivers. If you want to know more about how the premium rating works, call REBUS Brokers on 011 072 5960.
+          </div>
+</details>
+<!-- Question 2 -->
+<details class="group bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
+<h4 class="text-headline-sm font-headline-sm text-primary pr-8 leading-tight">Why does my premium increase every 12 months even though the value of my car diminishes over time?</h4>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 expand-icon">expand_more</span>
+</summary>
+<div class="p-6 pt-0 text-body-md text-on-surface-variant leading-relaxed">
+            You are not only covered for the theft of your vehicle but also for the repair of your vehicle. The cost of repairing your vehicle and parts used increase every year so your premium unfortunately has to increase in line with these costs even though your vehicle depreciated in value.
+          </div>
+</details>
+<!-- Question 3 -->
+<details class="group bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
+<h4 class="text-headline-sm font-headline-sm text-primary pr-8 leading-tight">What is an excess?</h4>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 expand-icon">expand_more</span>
+</summary>
+<div class="p-6 pt-0 text-body-md text-on-surface-variant leading-relaxed">
+            An excess is the amount you have to pay in the event of a loss and is the uninsured portion of your loss. You have several options available for reducing your basic excess. Speak to us today.
+          </div>
+</details>
+<!-- Question 4 -->
+<details class="group bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
+<h4 class="text-headline-sm font-headline-sm text-primary pr-8 leading-tight">What is the difference between Comprehensive cover, Third Party, Fire and Theft, and Third Party only?</h4>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 expand-icon">expand_more</span>
+</summary>
+<div class="p-6 pt-0 text-body-md text-on-surface-variant leading-relaxed">
+            Comprehensive motor cover gives you the widest cover with insurance against accidents and theft, including damage you may cause to another party. Third Party, Fire and Theft motor cover will cover you for damages against another party or if the vehicle is damaged as a direct result of fire, explosion, lightning, an attempted theft, or if it is stolen. While Third Party motor cover will only cover the other party and their property due to damages caused by you. This will not cover damages or loss to your vehicle.
+          </div>
+</details>
+<!-- Question 5 -->
+<details class="group bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
+<h4 class="text-headline-sm font-headline-sm text-primary pr-8 leading-tight">Tips on how to lower your insurance premiums:</h4>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 expand-icon">expand_more</span>
+</summary>
+<div class="p-6 pt-0 text-body-md text-on-surface-variant leading-relaxed">
+<ul class="space-y-3 list-disc pl-5">
+<li class="">When signing with the provider with the lowest rates look at their level of cover, client service and value-added benefits.</li>
+<li class="">Combine your motor and household insurance – combination policies usually cost less.</li>
+<li class="">Make your car safer – install a tracking device and immobiliser and you may qualify for a substantial discount on your premium.</li>
+<li class="">Try to keep your claims record clean because, when you make a claim, your premium will in all likelihood go up.</li>
+<li class="">Don’t claim for small incidents that you could pay for out of your own pocket such as a cracked windscreen on your car or a broken window in your house.</li>
+</ul>
+</div>
+</details>
+<!-- Question 6 -->
+<details class="group bg-surface-container-low rounded-lg border border-outline-variant overflow-hidden transition-all duration-300">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none focus:outline-none">
+<h4 class="text-headline-sm font-headline-sm text-primary pr-8 leading-tight">Value Added Products:</h4>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 expand-icon">expand_more</span>
+</summary>
+<div class="p-6 pt-0 text-body-md text-on-surface-variant leading-relaxed">
+<ul class="space-y-3 list-none">
+<li class=""><strong class="text-primary">Top up Cover:</strong> The difference between the settlement amount and the market value of your motor vehicle.</li>
+<li class=""><strong class="text-primary">Tyre Sure:</strong> Insuring your tyres against road hazards.</li>
+<li class=""><strong class="text-primary">Excess Sure:</strong> Insuring your excess resulting in less excess payable at the time of a claim.</li>
+<li class=""><strong class="text-primary">Car Hire:</strong> A car rented to you while your car is in for repairs.</li>
+<li class=""><strong class="text-primary">Personal Accident:</strong> Covers death or disability for you, your spouse, or nominated household members.</li>
+<li class=""><strong class="text-primary">Dent &amp; Scratches:</strong> Covers minor dents and scratches.</li>
+</ul>
+</div>
+</details>
+</div>
+</div>
+</section><footer class="bg-primary text-on-primary py-16 border-t border-white/10"><div class="container mx-auto px-4"><div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12"><div><img alt="Rebus Brokers Logo" class="h-16 w-auto mb-6 brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwqE-X40MzJUttK-w8_pug1IumskWNqqfjquXAnv7Q51XCHZb1odrcfNRLikuIDozhxiUP3K7QPf4vvfOhogOt_d4aXu1gT4nOJ1_OfL0tHBLEJlK6SuNw6-Y94HDFSCOBiUZV6BwLjpLJaK5iA6IiY1QiYIq8e5uk1idGl-REt7Cz2349IYG9QskJ4b_LKZZde1XP_RP9rZDGa_3YimyB_P3brvnFqHzhjygtprGqS5NIRyHMgH434WO_pcpR2yBZgNrELfeTSGPQ"/><p class="text-on-primary/70 text-sm leading-relaxed">Your trusted partner in finding the best insurance solutions tailored to your unique needs. Expert advice, personal service.</p></div><div><h4 class="text-headline-sm font-headline-sm mb-6 uppercase tracking-widest">Contact Us</h4><div class="space-y-4 text-sm text-on-primary/70"><p class="flex items-start gap-3"><span class="material-symbols-outlined text-secondary text-xl">location_on</span> 34 Warrington Hall, Nugget &amp; Cnr, Pietersen St, Johannesburg, 2001</p><p class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-xl">call</span> 011 072 5960</p><p class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary text-xl">mail</span> info@rebus.co.za</p></div></div><div><h4 class="text-headline-sm font-headline-sm mb-6 uppercase tracking-widest">Legal</h4><ul class="space-y-4 text-sm text-on-primary/70"><li class=""><a class="hover:text-secondary transition-colors" href="#">Privacy Policy</a></li><li class=""><a class="hover:text-secondary transition-colors" href="#">Terms &amp; Conditions</a></li><li class=""><a class="hover:text-secondary transition-colors" href="#">PAIA Manual</a></li><li class=""><a class="hover:text-secondary transition-colors" href="#">Conflict of Interest</a></li></ul></div></div><div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-on-primary/50 uppercase tracking-widest"><div class="">© 2024 REBUS BROKERS. ALL RIGHTS RESERVED.</div><div class="flex space-x-6"><a class="hover:text-white" href="#">LinkedIn</a><a class="hover:text-white" href="#">Facebook</a><a class="hover:text-white" href="#">Instagram</a></div></div></div></footer>
+<!-- END: FAQSection -->
+<!-- BEGIN: MainFooter -->
+<!-- END: MainFooter -->
+</body></html>
